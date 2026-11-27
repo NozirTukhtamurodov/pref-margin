@@ -26,7 +26,7 @@ python code/analyze_pref.py && python code/tables.py && python code/figures.py
 |---|---|
 | `results/*.csv` (9 files) | byte-identical to the files in this repository (SHA-256 equal) |
 | Tables 1–4, S1–S4 from `code/tables.py` | identical to the tables in the manuscript and supplement |
-| Recomputation of the earlier detector (`check_A.csv`) | 73 values compared with the stored reports; largest difference 1.1·10⁻¹⁶ |
+| Recomputation of the earlier detector (`check_A.csv`) | 73 values compared with the stored reports; largest difference 2.2·10⁻¹⁶ |
 | `pytest tests` | 6 passed |
 | `ruff check .` | no findings |
 
