@@ -1,0 +1,7 @@
+sample,cond,bins,kendall_tau,p
+uf_gap2,none,6,1.000000,0.002778
+uf_gap2,filter,6,1.000000,0.002778
+uf_gap4,none,4,1.000000,0.083333
+uf_gap4,filter,4,1.000000,0.083333
+shp,none,4,1.000000,0.083333
+shp,filter,4,1.000000,0.083333

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article."
+title: "Code and data for: What the likelihood margin detects when preference labels are swapped"
+version: 1.0.0
+date-released: 2026-11-27
+license: MIT
+type: software
+repository-code: "https://github.com/NozirTukhtamurodov/pref-margin"
+authors:
+  - family-names: Tukhtamurodov
+    given-names: Nozir
+    affiliation: "Samarkand State University named after Sharof Rashidov"
+    orcid: "https://orcid.org/0000-0002-4477-2497"
+keywords:
+  - preference data
+  - label noise
+  - direct preference optimization
+  - likelihood margin
+  - data curation

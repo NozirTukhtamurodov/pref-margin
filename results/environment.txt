@@ -1,0 +1,8 @@
+python 3.12.6
+numpy 2.5.2
+scipy 1.18.1
+sklearn 1.9.0
+platform Windows-11-10.0.22631-SP0
+OMP/MKL/OPENBLAS_NUM_THREADS=1
+B=3000 seed=1337 R_sweep=200
+wall_s 109

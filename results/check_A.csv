@@ -1,0 +1,96 @@
+sample,scorer,cond,n,what,recomputed,stored,diff
+orca,qwen1.5b,none,11752,"margin, logistic OOF",0.836235,0.836235,1.110e-16
+orca,qwen1.5b,none,11752,raw length difference,0.816358,0.816358,-1.110e-16
+orca,qwen1.5b,none,11752,"margin, raw rank (vs OOF)",0.163629,0.836235,-6.726e-01
+orca,qwen1.5b,filter,2882,"margin, logistic OOF",0.792923,0.792923,1.110e-16
+orca,qwen1.5b,filter,2882,raw length difference,0.578274,0.578274,0.000e+00
+orca,qwen1.5b,filter,2882,"margin, raw rank (vs OOF)",0.206755,0.792923,-5.862e-01
+orca,qwen1.5b,covariate,11752,"margin, logistic OOF",0.878276,0.878276,1.110e-16
+orca,qwen1.5b,covariate,11752,raw length difference,0.816358,0.816358,-1.110e-16
+orca,qwen1.5b,covariate,11752,"length only, logistic OOF",0.816073,0.816073,-1.110e-16
+uf_gap4,qwen1.5b,none,9150,"margin, logistic OOF",0.753159,0.753159,0.000e+00
+uf_gap4,qwen1.5b,none,9150,raw length difference,0.380936,0.380936,-5.551e-17
+uf_gap4,qwen1.5b,none,9150,"margin, raw rank (vs OOF)",0.753373,0.753159,2.144e-04
+uf_gap4,qwen1.5b,filter,1498,"margin, logistic OOF",0.769718,0.769718,0.000e+00
+uf_gap4,qwen1.5b,filter,1498,raw length difference,0.476010,0.476010,0.000e+00
+uf_gap4,qwen1.5b,filter,1498,"margin, raw rank (vs OOF)",0.770563,0.769718,8.448e-04
+uf_gap4,qwen1.5b,covariate,9150,"margin, logistic OOF",0.739272,0.739272,-1.110e-16
+uf_gap4,qwen1.5b,covariate,9150,raw length difference,0.380936,0.380936,-5.551e-17
+uf_gap4,qwen1.5b,covariate,9150,"length only, logistic OOF",0.618872,0.618872,1.110e-16
+uf_gap2,qwen1.5b,none,14163,"margin, logistic OOF",0.689298,0.689298,1.110e-16
+uf_gap2,qwen1.5b,none,14163,raw length difference,0.356413,0.356413,5.551e-17
+uf_gap2,qwen1.5b,none,14163,"margin, raw rank (vs OOF)",0.689352,0.689298,5.491e-05
+uf_gap2,qwen1.5b,filter,3070,"margin, logistic OOF",0.640267,0.640267,0.000e+00
+uf_gap2,qwen1.5b,filter,3070,raw length difference,0.465133,0.465133,0.000e+00
+uf_gap2,qwen1.5b,filter,3070,"margin, raw rank (vs OOF)",0.641195,0.640267,9.276e-04
+uf_gap2,qwen1.5b,covariate,14163,"margin, logistic OOF",0.696236,0.696236,0.000e+00
+uf_gap2,qwen1.5b,covariate,14163,raw length difference,0.356413,0.356413,5.551e-17
+uf_gap2,qwen1.5b,covariate,14163,"length only, logistic OOF",0.643208,0.643208,1.110e-16
+hh,qwen1.5b,none,14980,"margin, logistic OOF",0.564865,0.564865,1.110e-16
+hh,qwen1.5b,none,14980,raw length difference,0.468589,0.468589,5.551e-17
+hh,qwen1.5b,none,14980,"margin, raw rank (vs OOF)",0.564872,0.564865,6.791e-06
+hh,qwen1.5b,filter,3888,"margin, logistic OOF",0.563927,0.563927,0.000e+00
+hh,qwen1.5b,filter,3888,raw length difference,0.518705,0.518705,0.000e+00
+hh,qwen1.5b,filter,3888,"margin, raw rank (vs OOF)",0.564428,0.563927,5.008e-04
+hh,qwen1.5b,covariate,14980,"margin, logistic OOF",0.556157,0.556157,-1.110e-16
+hh,qwen1.5b,covariate,14980,raw length difference,0.468589,0.468589,5.551e-17
+hh,qwen1.5b,covariate,14980,"length only, logistic OOF",0.530308,0.530308,0.000e+00
+uf_gap0,qwen1.5b,none,1916,"margin, logistic OOF",0.618593,0.618593,0.000e+00
+uf_gap0,qwen1.5b,none,1916,raw length difference,0.391364,0.391364,5.551e-17
+uf_gap0,qwen1.5b,none,1916,"margin, raw rank (vs OOF)",0.620540,0.618593,1.947e-03
+uf_gap0,qwen1.5b,filter,562,"margin, logistic OOF",0.467363,0.467363,5.551e-17
+uf_gap0,qwen1.5b,filter,562,raw length difference,0.453653,0.453653,5.551e-17
+uf_gap0,qwen1.5b,filter,562,"margin, raw rank (vs OOF)",0.518418,0.467363,5.106e-02
+"shp ratio [1.0, 1.5)",qwen1.5b,filter,543,"margin, logistic OOF",0.510839,0.510839,-1.110e-16
+"shp ratio [1.5, 2.0)",qwen1.5b,filter,589,"margin, logistic OOF",0.515645,0.515645,0.000e+00
+"shp ratio [2.0, 3.0)",qwen1.5b,filter,544,"margin, logistic OOF",0.470941,0.470941,-5.551e-17
+"shp ratio [3.0, 5.0)",qwen1.5b,filter,442,"margin, logistic OOF",0.549739,0.549739,0.000e+00
+"shp ratio [5.0, 1000000000.0)",qwen1.5b,filter,500,"margin, logistic OOF",0.548110,0.548110,0.000e+00
+orca_487,qwen1.5b,none,475,"margin, logistic OOF",0.806264,0.806264,0.000e+00
+orca_487,qwen1.5b,none,475,raw length difference,0.846202,0.846202,-2.220e-16
+orca_487,qwen1.5b,none,475,"margin, raw rank (vs OOF)",0.192509,0.806264,-6.138e-01
+orca_487,qwen1.5b,filter,120,"margin, logistic OOF",0.774420,0.774420,1.110e-16
+orca_487,qwen1.5b,filter,120,raw length difference,0.574634,0.574634,0.000e+00
+orca_487,qwen1.5b,filter,120,"margin, raw rank (vs OOF)",0.215201,0.774420,-5.592e-01
+orca_487,qwen0.5b,none,475,"margin, logistic OOF",0.786237,0.786237,0.000e+00
+orca_487,qwen0.5b,none,475,raw length difference,0.846202,0.846202,-2.220e-16
+orca_487,qwen0.5b,none,475,"margin, raw rank (vs OOF)",0.211627,0.786237,-5.746e-01
+orca_487,qwen0.5b,filter,120,"margin, logistic OOF",0.768926,0.768926,1.110e-16
+orca_487,qwen0.5b,filter,120,raw length difference,0.574634,0.574634,0.000e+00
+orca_487,qwen0.5b,filter,120,"margin, raw rank (vs OOF)",0.223443,0.768926,-5.455e-01
+orca_487,qwen0.5b,covariate,475,"margin, logistic OOF",0.856596,0.856596,1.110e-16
+orca_487,qwen0.5b,covariate,475,raw length difference,0.846202,0.846202,-2.220e-16
+orca_487,qwen0.5b,covariate,475,"length only, logistic OOF",0.842702,0.842702,0.000e+00
+orca_487,smollm1.7b,none,477,"margin, logistic OOF",0.896637,0.896637,0.000e+00
+orca_487,smollm1.7b,none,477,raw length difference,0.846132,0.846132,0.000e+00
+orca_487,smollm1.7b,none,477,"margin, raw rank (vs OOF)",0.102123,0.896637,-7.945e-01
+orca_487,smollm1.7b,filter,120,"margin, logistic OOF",0.844017,0.844017,0.000e+00
+orca_487,smollm1.7b,filter,120,raw length difference,0.574634,0.574634,0.000e+00
+orca_487,smollm1.7b,filter,120,"margin, raw rank (vs OOF)",0.154151,0.844017,-6.899e-01
+orca_487,smollm1.7b,covariate,477,"margin, logistic OOF",0.910490,0.910490,1.110e-16
+orca_487,smollm1.7b,covariate,477,raw length difference,0.846132,0.846132,0.000e+00
+orca_487,smollm1.7b,covariate,477,"length only, logistic OOF",0.843925,0.843925,0.000e+00
+uf_gap4_2000,qwen1.5b,none,1835,"margin, logistic OOF",0.751042,0.751042,0.000e+00
+uf_gap4_2000,qwen1.5b,none,1835,raw length difference,0.383377,0.383377,0.000e+00
+uf_gap4_2000,qwen1.5b,none,1835,"margin, raw rank (vs OOF)",0.751973,0.751042,9.307e-04
+uf_gap4_2000,qwen1.5b,filter,294,"margin, logistic OOF",0.772225,0.772225,0.000e+00
+uf_gap4_2000,qwen1.5b,filter,294,raw length difference,0.453718,0.453718,5.551e-17
+uf_gap4_2000,qwen1.5b,filter,294,"margin, raw rank (vs OOF)",0.780776,0.772225,8.551e-03
+uf_gap4_2000,qwen0.5b,none,1835,"margin, logistic OOF",0.710314,0.710314,0.000e+00
+uf_gap4_2000,qwen0.5b,none,1835,raw length difference,0.383377,0.383377,0.000e+00
+uf_gap4_2000,qwen0.5b,none,1835,"margin, raw rank (vs OOF)",0.710840,0.710314,5.257e-04
+uf_gap4_2000,qwen0.5b,filter,294,"margin, logistic OOF",0.726859,0.726859,0.000e+00
+uf_gap4_2000,qwen0.5b,filter,294,raw length difference,0.453718,0.453718,5.551e-17
+uf_gap4_2000,qwen0.5b,filter,294,"margin, raw rank (vs OOF)",0.737076,0.726859,1.022e-02
+uf_gap4_2000,qwen0.5b,covariate,1835,"margin, logistic OOF",0.706059,0.706059,1.110e-16
+uf_gap4_2000,qwen0.5b,covariate,1835,raw length difference,0.383377,0.383377,0.000e+00
+uf_gap4_2000,qwen0.5b,covariate,1835,"length only, logistic OOF",0.616714,0.616714,0.000e+00
+uf_gap4_2000,smollm1.7b,none,1850,"margin, logistic OOF",0.719681,0.719681,-1.110e-16
+uf_gap4_2000,smollm1.7b,none,1850,raw length difference,0.382750,0.382750,0.000e+00
+uf_gap4_2000,smollm1.7b,none,1850,"margin, raw rank (vs OOF)",0.720182,0.719681,5.007e-04
+uf_gap4_2000,smollm1.7b,filter,295,"margin, logistic OOF",0.755250,0.755250,1.110e-16
+uf_gap4_2000,smollm1.7b,filter,295,raw length difference,0.453885,0.453885,-5.551e-17
+uf_gap4_2000,smollm1.7b,filter,295,"margin, raw rank (vs OOF)",0.761384,0.755250,6.134e-03
+uf_gap4_2000,smollm1.7b,covariate,1850,"margin, logistic OOF",0.698573,0.698573,1.110e-16
+uf_gap4_2000,smollm1.7b,covariate,1850,raw length difference,0.382750,0.382750,0.000e+00
+uf_gap4_2000,smollm1.7b,covariate,1850,"length only, logistic OOF",0.617071,0.617071,-1.110e-16
